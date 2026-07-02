@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# iOS
+ios/MobileNativeSkeleton.xcodeproj/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace/
+ios/*.xcuserstate
+ios/Pods/
+ios/*.ipa
+ios/*.app
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/*.iml
+android/.idea/
+android/captures/
+android/externalNativeBuild/
+android/*.apk
+android/*.aab
+
+# IDEs
+.vscode/
+*.swp
+*.swo
+
+# Pi
+.pi-agent-browser-artifacts/

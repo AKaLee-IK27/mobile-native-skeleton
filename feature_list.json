@@ -1,0 +1,20 @@
+{
+  "project": "MobileNativeSkeleton",
+  "features": [
+    {
+      "id": "skeleton",
+      "title": "Native mobile skeleton with iOS and Android projects",
+      "status": "completed",
+      "evidence": "Both platforms build and unit tests pass; see README.md and init.sh",
+      "owner": null
+    },
+    {
+      "id": "sample-feature",
+      "title": "Sample feature placeholder",
+      "status": "pending",
+      "evidence": null,
+      "owner": null
+    }
+  ],
+  "active": "sample-feature"
+}

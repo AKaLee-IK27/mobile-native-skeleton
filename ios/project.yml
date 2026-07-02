@@ -1,0 +1,32 @@
+# XcodeGen project spec for MobileNativeSkeleton iOS app
+name: MobileNativeSkeleton
+targets:
+  MobileNativeSkeleton:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: MobileNativeSkeleton
+    settings:
+      base:
+        INFOPLIST_FILE: MobileNativeSkeleton/App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.mobilenativeskeleton
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: NO
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    dependencies: []
+  MobileNativeSkeletonTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: MobileNativeSkeletonTests
+    dependencies:
+      - target: MobileNativeSkeleton
+    settings:
+      base:
+        INFOPLIST_FILE: MobileNativeSkeletonTests/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.mobilenativeskeleton.tests
+        SWIFT_VERSION: "6.0"
